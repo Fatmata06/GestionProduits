@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des produits</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgba(22, 22, 22, 0.274);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 90%;
+            width: 90%;
+            background-color: white;
+            border: 1px solid darkblue;
+            border-radius: 10px;
+        }
+
+        .moncontain {
+            height: 88%;
+            width: 95%;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 4px;
+
+        }
+        .btn{
+            padding: 5px;
+            display: flex;
+            gap: 5px;
+        }
+        .btn-ajout{
+            flex: 1;
+            padding: 5px;
+            font-size: 1.5rem;
+            border-radius: 20px;
+
+        }
+         .mesproduits {
+            height: 88%;
+            width: 100%;
+            border: 1px solid darkblue;
+            border-radius: 10px;
+            align-self: center;
+            display: grid;
+grid-template-rows: repeat(1fr, 4);
+grid-template-columns: repeat(1fr, 6);
+        }
+       
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>GESTION DE PRODUITS</h1>
+        <div class="moncontain">
+            <div class="btn">
+                 <button class="btn-ajout btn-ajou">Afficher Produits</button>
+                 <button class="btn-ajout btn-recup">Récupérer Noms Produits</button>
+                 <button class="btn-ajout btn-pdis">Produits Disponibles</button>
+                 <button class="btn-ajout btn-prup ">Produits En Rupture</button>
+                 <button class="btn-ajout btn-cherId">Chercher Produits par ID</button>
+            </div>
+            <div class="mesproduits"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
